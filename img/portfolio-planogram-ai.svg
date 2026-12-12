@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1312"/>
+      <stop offset="100%" stop-color="#13221d"/>
+    </linearGradient>
+    <pattern id="grid1" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#009e66" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  <rect width="800" height="500" fill="url(#grid1)"/>
+  <rect x="36" y="34" width="170" height="30" rx="15" fill="#009e66" fill-opacity="0.18" stroke="#009e66" stroke-opacity="0.5"/>
+  <text x="121" y="54" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="600" fill="#00d084" text-anchor="middle">COMPUTER VISION</text>
+  <!-- Shelf Frame -->
+  <rect x="70" y="100" width="420" height="270" rx="12" fill="#161d1b" stroke="#2a3a35" stroke-width="2"/>
+  <line x1="90" y1="190" x2="470" y2="190" stroke="#2d423b" stroke-width="4"/>
+  <line x1="90" y1="280" x2="470" y2="280" stroke="#2d423b" stroke-width="4"/>
+  <!-- Detected products with bounding boxes -->
+  <rect x="110" y="122" width="54" height="60" rx="4" fill="#1f2d28"/>
+  <rect x="106" y="118" width="62" height="68" rx="4" fill="none" stroke="#00d084" stroke-width="2" stroke-dasharray="6 3"/>
+  <rect x="184" y="122" width="54" height="60" rx="4" fill="#1f2d28"/>
+  <rect x="180" y="118" width="62" height="68" rx="4" fill="none" stroke="#00d084" stroke-width="2"/>
+  <rect x="258" y="122" width="54" height="60" rx="4" fill="#1f2d28"/>
+  <rect x="254" y="118" width="62" height="68" rx="4" fill="none" stroke="#00d084" stroke-width="2"/>
+  <!-- OOS Alert Box -->
+  <rect x="334" y="118" width="110" height="68" rx="4" fill="#ff4d4f" fill-opacity="0.1" stroke="#ff6b6b" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="389" y="156" font-family="Poppins, Arial, sans-serif" font-size="12" font-weight="600" fill="#ff8787" text-anchor="middle">OOS ALERT</text>
+  <!-- Second shelf -->
+  <rect x="110" y="212" width="70" height="60" rx="4" fill="#1f2d28"/>
+  <rect x="106" y="208" width="78" height="68" rx="4" fill="none" stroke="#00d084" stroke-width="2"/>
+  <rect x="200" y="212" width="70" height="60" rx="4" fill="#1f2d28"/>
+  <rect x="196" y="208" width="78" height="68" rx="4" fill="none" stroke="#00d084" stroke-width="2"/>
+  <rect x="290" y="212" width="70" height="60" rx="4" fill="#1f2d28"/>
+  <rect x="286" y="208" width="78" height="68" rx="4" fill="none" stroke="#00d084" stroke-width="2"/>
+  <!-- Metrics Panel -->
+  <rect x="520" y="100" width="210" height="125" rx="12" fill="#161d1b" stroke="#009e66" stroke-opacity="0.4"/>
+  <text x="542" y="132" font-family="Poppins, Arial, sans-serif" font-size="13" fill="#9fb3ac">Audit Time Saved</text>
+  <text x="542" y="178" font-family="Poppins, Arial, sans-serif" font-size="40" font-weight="700" fill="#00d084">-35%</text>
+  <text x="542" y="205" font-family="Poppins, Arial, sans-serif" font-size="12" fill="#7c9189">National Retail Outlets</text>
+
+  <rect x="520" y="245" width="210" height="125" rx="12" fill="#161d1b" stroke="#2a3a35"/>
+  <text x="542" y="277" font-family="Poppins, Arial, sans-serif" font-size="13" fill="#9fb3ac">Planogram Compliance</text>
+  <text x="542" y="322" font-family="Poppins, Arial, sans-serif" font-size="36" font-weight="700" fill="#ffffff">98.4%</text>
+  <text x="542" y="349" font-family="Poppins, Arial, sans-serif" font-size="12" fill="#00d084">Real-time Image Recognition</text>
+
+  <text x="70" y="425" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Planogram Compliance AI</text>
+  <text x="70" y="454" font-family="Poppins, Arial, sans-serif" font-size="15" fill="#9fb3ac">Mayora Indah Tbk • Computer Vision &amp; Retail Analytics</text>
+</svg>

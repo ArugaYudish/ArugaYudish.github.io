@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1414"/>
+      <stop offset="100%" stop-color="#132024"/>
+    </linearGradient>
+    <pattern id="grid3" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#009e66" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)"/>
+  <rect width="800" height="500" fill="url(#grid3)"/>
+  <rect x="36" y="34" width="210" height="30" rx="15" fill="#009e66" fill-opacity="0.18" stroke="#009e66" stroke-opacity="0.5"/>
+  <text x="141" y="54" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="600" fill="#00d084" text-anchor="middle">DATA, BI &amp; MARKETPLACE</text>
+  <!-- KPI Cards -->
+  <rect x="65" y="95" width="210" height="95" rx="10" fill="#151e21" stroke="#28383d"/>
+  <text x="85" y="126" font-family="Poppins, Arial, sans-serif" font-size="12" fill="#93a8ae">Processing Speed</text>
+  <text x="85" y="168" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="700" fill="#00d084">+40%</text>
+
+  <rect x="295" y="95" width="210" height="95" rx="10" fill="#151e21" stroke="#28383d"/>
+  <text x="315" y="126" font-family="Poppins, Arial, sans-serif" font-size="12" fill="#93a8ae">Bottlenecks Reduced</text>
+  <text x="315" y="168" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff">-60%</text>
+
+  <rect x="525" y="95" width="210" height="95" rx="10" fill="#151e21" stroke="#28383d"/>
+  <text x="545" y="126" font-family="Poppins, Arial, sans-serif" font-size="12" fill="#93a8ae">SFA Data Architecture</text>
+  <text x="545" y="168" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="700" fill="#00d084">Automated</text>
+
+  <!-- Chart Panel -->
+  <rect x="65" y="210" width="670" height="155" rx="12" fill="#151e21" stroke="#28383d"/>
+  <rect x="105" y="300" width="38" height="45" rx="4" fill="#233b37"/>
+  <rect x="165" y="275" width="38" height="70" rx="4" fill="#295248"/>
+  <rect x="225" y="255" width="38" height="90" rx="4" fill="#009e66"/>
+  <rect x="285" y="280" width="38" height="65" rx="4" fill="#295248"/>
+  <rect x="345" y="240" width="38" height="105" rx="4" fill="#00d084"/>
+  <polyline points="430,320 490,295 550,305 610,255 685,235" fill="none" stroke="#00d084" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="430" cy="320" r="5" fill="#00d084"/>
+  <circle cx="490" cy="295" r="5" fill="#00d084"/>
+  <circle cx="550" cy="305" r="5" fill="#00d084"/>
+  <circle cx="610" cy="255" r="5" fill="#00d084"/>
+  <circle cx="685" cy="235" r="6" fill="#ffffff" stroke="#00d084" stroke-width="3"/>
+
+  <text x="65" y="425" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Internal Marketplace &amp; BI Dashboards</text>
+  <text x="65" y="454" font-family="Poppins, Arial, sans-serif" font-size="15" fill="#9fb3ac">Mayora Indah Tbk • Enterprise Web App &amp; National Sales Analytics</text>
+</svg>

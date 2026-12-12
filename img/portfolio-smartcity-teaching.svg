@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1316"/>
+      <stop offset="100%" stop-color="#13211d"/>
+    </linearGradient>
+    <pattern id="grid6" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#009e66" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg6)"/>
+  <rect width="800" height="500" fill="url(#grid6)"/>
+  <rect x="36" y="34" width="225" height="30" rx="15" fill="#009e66" fill-opacity="0.18" stroke="#009e66" stroke-opacity="0.5"/>
+  <text x="148" y="54" font-family="Poppins, Arial, sans-serif" font-size="13" font-weight="600" fill="#00d084" text-anchor="middle">SMART CITY &amp; FULL-STACK</text>
+
+  <rect x="65" y="105" width="320" height="245" rx="12" fill="#151d21" stroke="#009e66" stroke-opacity="0.4"/>
+  <text x="90" y="148" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="700" fill="#00d084">Telkom Indonesia</text>
+  <text x="90" y="176" font-family="Poppins, Arial, sans-serif" font-size="14" fill="#ffffff">Smart City Urban Platform</text>
+  <text x="90" y="218" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff">&gt; Rp 1B</text>
+  <text x="90" y="244" font-family="Poppins, Arial, sans-serif" font-size="13" fill="#9fb3ac">Product Value • 20+ Features • 10+ Modules</text>
+  <text x="90" y="315" font-family="Poppins, Arial, sans-serif" font-size="12" fill="#00d084">Delivered in 6 Months (20+ Team)</text>
+
+  <rect x="415" y="105" width="320" height="245" rx="12" fill="#151d21" stroke="#28383d"/>
+  <text x="440" y="148" font-family="Poppins, Arial, sans-serif" font-size="18" font-weight="700" fill="#00d084">Sinar Mas Land &amp; Microservices</text>
+  <text x="440" y="176" font-family="Poppins, Arial, sans-serif" font-size="14" fill="#ffffff">Room Key &amp; 15+ Web Apps</text>
+  <text x="440" y="218" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="700" fill="#ffffff">99.5%</text>
+  <text x="440" y="244" font-family="Poppins, Arial, sans-serif" font-size="13" fill="#9fb3ac">Uptime • 30+ Features • 20+ REST APIs</text>
+  <text x="440" y="315" font-family="Poppins, Arial, sans-serif" font-size="12" fill="#00d084">1st Winner Innovation Award 2023</text>
+
+  <text x="65" y="425" font-family="Poppins, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Smart City &amp; Enterprise Web Systems</text>
+  <text x="65" y="454" font-family="Poppins, Arial, sans-serif" font-size="15" fill="#9fb3ac">Telkom Indonesia • Sinar Mas Land • Full-Stack Microservices</text>
+</svg>
